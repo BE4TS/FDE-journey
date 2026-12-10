@@ -9,3 +9,4 @@
 | Nov 9  | 12:45 | 13:55 | 1.2   | Postgres setup, .env, load.py, first SQL queries, stopped tracking data/clean  |
 | Nov 10 | 20:55 | 21:11 | 0.3   | at_risk_students SQL view                                                       |
 | Nov 13 | 11:58 | 12:52 | 0.9   | FastAPI endpoints, tests caught a real bug, load.py rebuilds view, dashboard   |
+| Dec 10 | 11:36 | 12:32 | 0.9   | /attendance endpoint, dashboard chart, README screenshot, client/server theory |
