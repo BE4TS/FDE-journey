@@ -10,3 +10,4 @@
 | Nov 10 | 20:55 | 21:11 | 0.3   | at_risk_students SQL view                                                       |
 | Nov 13 | 11:58 | 12:52 | 0.9   | FastAPI endpoints, tests caught a real bug, load.py rebuilds view, dashboard   |
 | Dec 10 | 11:36 | 12:32 | 0.9   | /attendance endpoint, dashboard chart, README screenshot, client/server theory |
+| Dec 11 | 10:13–11:27 | 1.2 | Project 1 write-up. First LLM call with Groq, key kept in .env. JSON output and validation. |
